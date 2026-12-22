@@ -72,11 +72,15 @@ Azure Notification Hubs is a massively scalable mobile push notification engine 
 
 Everything profiled for Azure Notification Hubs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/microsoft-azure-notification-hubs/](https://apis.io/providers/microsoft-azure-notification-hubs/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (7)
 
-- [Azure Notification Hubs Installations API](https://apis.io/apis/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-installations-api/) — The Installations API from Azure Notification Hubs — 1 operation(s) for installations.
-- [Azure Notification Hubs Notifications API](https://apis.io/apis/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-notifications-api/) — The Notifications API from Azure Notification Hubs — 1 operation(s) for notifications.
-- [Azure Notification Hubs Registrations API](https://apis.io/apis/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-registrations-api/) — The Registrations API from Azure Notification Hubs — 1 operation(s) for registrations.
+- [Azure Notification Hubs Hubs API](https://apis.io/apis/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-hubs-api/) — The Hubs API from Azure Notification Hubs — 9 operation(s) for hubs.
+- [Azure Notification Hubs Namespaces API](https://apis.io/apis/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-namespaces-api/) — The Namespaces API from Azure Notification Hubs — 9 operation(s) for namespaces.
+- [Azure Notification Hubs Operations API](https://apis.io/apis/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-operations-api/) — The Operations API from Azure Notification Hubs — 1 operation(s) for operations.
+- [Azure Notification Hubs Installations API](https://apis.io/apis/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-installations-api/) — The Installations API from Azure Notification Hubs, for installations.
+- [Azure Notification Hubs Notifications API](https://apis.io/apis/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-notifications-api/) — The Notifications API from Azure Notification Hubs, for notifications.
+- [Azure Notification Hubs Registrations API](https://apis.io/apis/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-registrations-api/) — The Registrations API from Azure Notification Hubs, for registrations.
+- [Azure Notification Hubs Private Link API](https://apis.io/apis/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-private-link-api/) — The Private Link API from Azure Notification Hubs, for private link.
 
 ### Published properties
 
@@ -86,7 +90,30 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Microsoft Azure Notification Hubs Agentic Access](https://apis.io/agentic-access/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-agentic-access/)
+- [Azure Notification Hubs Agentic Access](https://apis.io/agentic-access/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-agentic-access/)
+
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [CheckAvailabilityParameters](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-check-availability-parameters/)
+- [CheckAvailabilityResult](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-check-availability-result/)
+- [DebugSendResponse](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-debug-send-response/)
+- [OperationListResult](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-operation-list-result/)
+- [PnsCredentialsResource](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-pns-credentials-resource/)
+- [PrivateEndpointConnectionResource](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-private-endpoint-connection-resource/)
+- [PrivateEndpointConnectionResourceListResult](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-private-endpoint-connection-resource-list-result/)
+- [PrivateLinkResource](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-private-link-resource/)
+- [PrivateLinkResourceListResult](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-private-link-resource-list-result/)
+- [ResourceListKeys](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-resource-list-keys/)
+- [SharedAccessAuthorizationRuleListResult](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-shared-access-authorization-rule-list-result/)
+- [SharedAccessAuthorizationRuleResource](https://apis.io/schemas/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-shared-access-authorization-rule-resource/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Microsoft Azure Notification Hubs Context](https://apis.io/jsonld/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-context/)
 
 #### Collections (4)
 
@@ -97,30 +124,51 @@ Postman and Open Collection request collections.
 - [Azure Notification Hubs REST Installations Notifications API](https://apis.io/collections/microsoft-azure-notification-hubs/open-microsoft-azure-notification-hubs-notifications-api/)
 - [Azure Notification Hubs REST Installations Registrations API](https://apis.io/collections/microsoft-azure-notification-hubs/open-microsoft-azure-notification-hubs-registrations-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Azure Notification Hubs Hubs Api Phrasing Overlay](https://apis.io/overlays/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-hubs-api-phrasing-overlay/)
+- [Azure Notification Hubs Namespaces Api Phrasing Overlay](https://apis.io/overlays/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-namespaces-api-phrasing-overlay/)
+- [Azure Notification Hubs Operations Api Phrasing Overlay](https://apis.io/overlays/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-operations-api-phrasing-overlay/)
+- [Azure Notification Hubs Private Link Api Phrasing Overlay](https://apis.io/overlays/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-private-link-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Azure Notification Hubs API Rules](https://apis.io/rules/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Microsoft Azure Notification Hubs Authentication](https://apis.io/security/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-authentication/)
-- [Microsoft Azure Notification Hubs Domain Security](https://apis.io/security/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-domain-security/)
+- [Azure Notification Hubs Authentication](https://apis.io/security/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-authentication/)
+- [Azure Notification Hubs Domain Security](https://apis.io/security/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Azure Notification Hubs Scopes](https://apis.io/scopes/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Microsoft Azure Notification Hubs Plans Pricing](https://apis.io/plans/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-plans-pricing/)
+- [Azure Notification Hubs Plans Pricing](https://apis.io/plans/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Microsoft Azure Notification Hubs Rate Limits](https://apis.io/rate-limits/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-rate-limits/)
+- [Azure Notification Hubs Rate Limits](https://apis.io/rate-limits/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Microsoft Azure Notification Hubs Finops](https://apis.io/finops/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-finops/)
+- [Azure Notification Hubs Finops](https://apis.io/finops/microsoft-azure-notification-hubs/microsoft-azure-notification-hubs-finops/)
 
 ## Where to find this API
 
@@ -128,26 +176,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://azure.microsoft.com/en-us/products/notification-hubs)
 - [Documentation](https://learn.microsoft.com/en-us/azure/notification-hubs/)
+- [Getting started](https://learn.microsoft.com/en-us/adaptive-cards/sdk/rendering-cards/android/getting-started)
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/notification-hubs/)
 - [Support](https://support.microsoft.com/)
+- [Changelog](https://developer.microsoft.com/en-us/changelog)
+- [Blog](https://azure.microsoft.com/en-us/blog/)
+- [Security](https://www.microsoft.com/security)
 - [Terms of service](https://www.microsoft.com/en-us/legal/terms-of-use)
 - [Privacy policy](https://privacy.microsoft.com/en-us/privacystatement)
 - [GitHub](https://github.com/Azure)
+- [Status](https://azure.status.microsoft/en-us/status)
 
 ## API Evangelist rating
 
-**Kin Score 38.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 56.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
-| Contract quality | 46.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 23.8 |
-| Access clarity | 52.6 |
+| Discoverability | 83.9 |
+| Contract quality | 57.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 57.1 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 53.2 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 20.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -157,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -170,8 +223,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/microsoft-azure-notification-hubs/](https://apis.io/providers/microsoft-azure-notification-hubs/).
 
